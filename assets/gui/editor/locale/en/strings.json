@@ -387,6 +387,7 @@
 	"animation.block":                                     "Sequence %1/%2",
 	"animation.frame":                                     "Frame %1/%2",
 	"animation.sprite":                                    "Image",
+	"animation.sprite.browse":                            "Browse",
 	"animation.bounds":                                    "Bounds",
 	"animation.offset":                                    "Offset",
 	"animation.duration":                                  "Duration",

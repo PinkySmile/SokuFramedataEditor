@@ -202,7 +202,15 @@ EditBox.Sprite {
     DefaultText = "assets/...";
     Position = (110, 170);
     Renderer = &4;
-    Size = (180, 21);
+    Size = (110, 21);
+    TextSize = 13;
+}
+
+Button.SpriteButton {
+    Position = (225, 170);
+    Renderer = &1;
+    Size = (66, 21);
+    Text = "animation.sprite.browse";
     TextSize = 13;
 }
 

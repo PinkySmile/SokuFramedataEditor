@@ -2707,6 +2707,8 @@ void SpiralOfFate::MainWindow::_placeUIHooks(tgui::Container &container)
 			this->_editor.setCanCopyLast(false);
 			this->_editor.setCanCopyNext(blk.size() != 1);
 		});
+	if (auto spriteButton = container.get<tgui::Button>("SpriteButton"))
+		spriteButton->onClick([this]{ this->_createSpritePopup(); });
 	if (boundsButton)
 		boundsButton->onClick([] {
 			// TODO: Not implemented
@@ -3647,6 +3649,8 @@ void SpiralOfFate::MainWindow::tick()
 		this->refreshMenuItems();
 		this->_requireReload = false;
 	}
+	if (this->_spritePickerTick)
+		this->_spritePickerTick();
 	this->_timer++;
 	if (this->_timer % 2 == 0) {
 		if (this->_colorChangeSource != 255) {
